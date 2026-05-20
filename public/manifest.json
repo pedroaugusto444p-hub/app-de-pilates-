@@ -1,0 +1,36 @@
+{
+  "name": "Reto Wall Pilates",
+  "short_name": "Wall Pilates",
+  "description": "App gamificado de 21 dias para transformação física e postural através do Wall Pilates.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCF9F5",
+  "theme_color": "#E5BA73",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/1JhLhtRP/Chat-GPT-Image-18-de-mai-de-2026-21-15-27.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/1JhLhtRP/Chat-GPT-Image-18-de-mai-de-2026-21-15-27.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/1JhLhtRP/Chat-GPT-Image-18-de-mai-de-2026-21-15-27.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://i.ibb.co/1JhLhtRP/Chat-GPT-Image-18-de-mai-de-2026-21-15-27.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

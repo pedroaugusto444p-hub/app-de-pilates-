@@ -1,0 +1,6 @@
+{
+  "name": "Reto Wall Pilates",
+  "description": "App gamificado de 21 dias para transformação física e postural através do Wall Pilates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
